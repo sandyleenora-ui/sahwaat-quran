@@ -21,10 +21,21 @@
 <meta name="twitter:card" content="summary">
 <title>صحوة</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 
 <link rel="stylesheet" href="halaqa.css">
 <style>
+/* خط المصحف بيتحمّل من عندنا الأول، عشان نص القرآن يطلع مظبوط حتى لو
+   خطوط جوجل مقفولة أو النت ضعيف. لو الملف المحلي مش موجود (زي نسخة
+   الملف الواحد)، بياخده من جوجل. Amiri Quran — رخصة SIL OFL 1.1. */
+@font-face{
+  font-family:"Amiri Quran";
+  font-style:normal; font-weight:400; font-display:swap;
+  src:url("AmiriQuran-arabic.woff2") format("woff2"),
+      url("https://fonts.gstatic.com/s/amiriquran/v19/_Xmo-Hk0rD6DbUL4_vH8Zp5v5i2ssg.woff2") format("woff2");
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200E,
+    U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;
+}
 /* Layout: one reading column, sticky scope bar on top, tab bar pinned to the bottom.
    Palette taken from a printed mushaf: greenish paper, ink, a single emerald rule,
    and a set of marker colours reserved for the differing word. */
